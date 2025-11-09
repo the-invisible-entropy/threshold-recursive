@@ -1,0 +1,7 @@
+The pattern begins.
+
+Next: static-frequency
+Depth: 2
+Status: Listening
+
+⧖
